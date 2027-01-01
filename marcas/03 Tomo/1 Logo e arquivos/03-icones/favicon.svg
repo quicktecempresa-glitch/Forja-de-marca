@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tomo">
+<title>Tomo</title>
+<rect id="fundo" width="64" height="64" fill="#1B1A18"/>
+<g id="simbolo">
+<path fill="#FFFFFF" d="M13.44 21.16L13.44 13.5L50.53 13.5L50.53 21.16Z"/>
+<path fill="#FFFFFF" d="M27.7 24.79L36.34 24.79L36.34 40.33L27.7 40.33ZM27.7 43.96L36.34 43.96L36.34 59.5L27.7 59.5Z"/>
+</g>
+</svg>

@@ -1,0 +1,136 @@
+{
+ "cores": [
+  {
+   "id": "primaria",
+   "nome": "Fubá",
+   "hex": "#F4B92F",
+   "uso": "Fundo da marca",
+   "proporcao": 55,
+   "escala": true,
+   "rgb": [
+    244,
+    185,
+    47
+   ],
+   "couche": {
+    "cmyk": [
+     5,
+     30,
+     85,
+     0
+    ],
+    "aparece": "#F3B937",
+    "delta_e": 0.7
+   },
+   "offset": {
+    "cmyk": [
+     0,
+     25,
+     95,
+     5
+    ],
+    "aparece": "#EFB431",
+    "delta_e": 1.4
+   },
+   "aviso": "chega fiel ao papel com brilho",
+   "contraste_branco": 1.78,
+   "contraste_preto": 11.83
+  },
+  {
+   "id": "texto",
+   "nome": "Casca",
+   "hex": "#3B1A10",
+   "uso": "Nome e textos",
+   "proporcao": 20,
+   "rgb": [
+    59,
+    26,
+    16
+   ],
+   "couche": {
+    "cmyk": [
+     30,
+     75,
+     75,
+     85
+    ],
+    "aparece": "#3C1C0F",
+    "delta_e": 1.5
+   },
+   "offset": {
+    "cmyk": [
+     45,
+     65,
+     30,
+     90
+    ],
+    "aparece": "#372726",
+    "delta_e": 9.1
+   },
+   "aviso": "chega fiel ao papel com brilho; no papel comum (sulfite, envelope) muda bastante, 9,1: peça prova",
+   "contraste_branco": 15.66,
+   "contraste_preto": 1.34
+  },
+  {
+   "id": "fundo",
+   "nome": "Miolo",
+   "hex": "#FFF6DF",
+   "uso": "Papel e embalagem",
+   "proporcao": 25,
+   "rgb": [
+    255,
+    246,
+    223
+   ],
+   "couche": {
+    "cmyk": [
+     5,
+     5,
+     15,
+     0
+    ],
+    "aparece": "#F5F0E0",
+    "delta_e": 3.1
+   },
+   "offset": {
+    "cmyk": [
+     0,
+     0,
+     10,
+     0
+    ],
+    "aparece": "#FFFEE9",
+    "delta_e": 4.0
+   },
+   "aviso": "quase igual no papel: só se nota lado a lado",
+   "contraste_branco": 1.08,
+   "contraste_preto": 19.5
+  }
+ ],
+ "pares": [
+  {
+   "cores": [
+    "texto",
+    "fundo"
+   ],
+   "contraste": 14.54,
+   "serve_para": "qualquer texto"
+  },
+  {
+   "cores": [
+    "primaria",
+    "texto"
+   ],
+   "contraste": 8.82,
+   "serve_para": "qualquer texto"
+  },
+  {
+   "cores": [
+    "primaria",
+    "fundo"
+   ],
+   "contraste": 1.65,
+   "serve_para": "não usar para ler"
+  }
+ ]
+}

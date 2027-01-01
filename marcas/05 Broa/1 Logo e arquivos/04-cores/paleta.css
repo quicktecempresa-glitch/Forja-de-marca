@@ -1,0 +1,18 @@
+:root {
+  --cor-primaria: #F4B92F; /* Fubá */
+  --cor-texto: #3B1A10; /* Casca */
+  --cor-fundo: #FFF6DF; /* Miolo */
+  --primaria-50: #FFF6E5;
+  --primaria-100: #FCEBCB;
+  --primaria-200: #FED482;
+  --primaria-300: #F4B92F;
+  --primaria-400: #D8A009;
+  --primaria-500: #B88803;
+  --primaria-600: #976E00;
+  --primaria-700: #75570C;
+  --primaria-800: #573F05;
+  --primaria-900: #3C2A01;
+  --primaria-950: #231600;
+  --fonte-titulo: "Baloo 2", system-ui, sans-serif;
+  --fonte-texto: "Nunito", system-ui, sans-serif;
+}

@@ -1,0 +1,197 @@
+{
+  "nome": "Ramal",
+  "slug": "ramal",
+  "complemento": "Caminhadas guiadas",
+  "tagline": "Saia da linha. Volte no mesmo dia.",
+  "brasa": "Sair da linha e voltar",
+  "frase_unica": "Caminhadas guiadas por ferrovias desativadas, com ida e volta no mesmo dia.",
+  "publico": "Gente da cidade que anda pouco e quer um sábado diferente sem virar atleta.",
+  "personalidade": [
+    "Animados, mas não atléticos",
+    "Organizados, mas não rígidos",
+    "Curiosos, mas não professores"
+  ],
+  "conceito_logo": "A perna do R sai da linha, vira trilha e volta.",
+  "ingredientes": [
+    "A perna do R",
+    "A trilha de ida e volta"
+  ],
+  "cores": [
+    {
+      "id": "primaria",
+      "nome": "Dormente",
+      "hex": "#2A211C",
+      "uso": "Logo, textos e fundos escuros. A madeira tratada do trilho.",
+      "proporcao": 25,
+      "pantone": "",
+      "escala": true,
+      "cmyk": [
+        0,
+        0,
+        0,
+        100
+      ]
+    },
+    {
+      "id": "destaque",
+      "nome": "Sinaleira",
+      "hex": "#F4B41A",
+      "uso": "Fundo de capa, placa e camiseta. Nunca em texto.",
+      "proporcao": 30,
+      "pantone": "",
+      "escala": true,
+      "cmyk": [
+        0,
+        30,
+        90,
+        5
+      ]
+    },
+    {
+      "id": "fundo",
+      "nome": "Bilhete",
+      "hex": "#F6EFDF",
+      "uso": "Fundo de quase tudo. Papel de passagem antiga.",
+      "proporcao": 40,
+      "pantone": "",
+      "cmyk": [
+        5,
+        5,
+        15,
+        0
+      ]
+    },
+    {
+      "id": "apoio",
+      "nome": "Brita",
+      "hex": "#A39C8E",
+      "uso": "Linhas e legendas grandes.",
+      "proporcao": 5,
+      "pantone": "",
+      "cmyk": [
+        40,
+        35,
+        40,
+        5
+      ]
+    }
+  ],
+  "tipografia": {
+    "titulo": {
+      "familia": "Archivo",
+      "peso": 700,
+      "arquivo": "fontes/Archivo-700.ttf",
+      "uso": "Títulos e placas"
+    },
+    "texto": {
+      "familia": "Archivo",
+      "peso": 400,
+      "arquivo": "fontes/Archivo-400.ttf",
+      "uso": "Textos e mapas"
+    }
+  },
+  "logos": {
+    "principal": "logos/principal.svg",
+    "simbolo": "logos/simbolo.svg",
+    "descricao": "logos/descricao.svg",
+    "selo": "logos/selo.svg"
+  },
+  "versoes": {
+    "icone": {
+      "fundo": "#F4B41A",
+      "cores": {
+        "*": "#2A211C"
+      }
+    },
+    "fundo_escuro": "#2A211C",
+    "negativo": {
+      "primaria": "#F6EFDF"
+    }
+  },
+  "area_protecao": {
+    "texto": "Duas espessuras da trilha em todos os lados",
+    "fracao_do_simbolo": 0.24
+  },
+  "voz": {
+    "somos": [
+      "Animados",
+      "Organizados",
+      "Curiosos"
+    ],
+    "nao_somos": [
+      "Atléticos",
+      "Rígidos",
+      "Professorais"
+    ],
+    "botao": "Ver a próxima saída",
+    "exemplos": [
+      {
+        "antes": "Trekking nível iniciante com guia credenciado",
+        "depois": "São 8 km planos. Dá para ir de tênis"
+      },
+      {
+        "antes": "Desconecte-se e viva experiências únicas",
+        "depois": "Saída às 7h, volta às 16h, com café no meio"
+      }
+    ]
+  },
+  "nao_faca": [
+    "Não corte a volta da trilha: ela é a promessa",
+    "Não mude a espessura do traço",
+    "Não use a trilha solta, sem o R",
+    "Não escreva o nome com outra letra",
+    "Não ponha a logo amarela sobre fundo claro"
+  ],
+  "elementos": {
+    "grade": "",
+    "padrao": "",
+    "padrao_texto": "",
+    "imagens": []
+  },
+  "estilo": {
+    "raio": 0,
+    "foco": "baixo direita"
+  },
+  "historia": {
+    "ouvimos": [
+      "O pessoal acha que trilha é coisa de atleta",
+      "A graça é andar onde passava o trem",
+      "Todo mundo usa montanha e verde"
+    ],
+    "gasto": [
+      "Montanha com sol",
+      "Bota, mochila e bússola",
+      "Verde com marrom"
+    ],
+    "vago": [
+      "O mundo do trem",
+      "Amarelo de sinalização",
+      "A volta, e não só a chegada"
+    ],
+    "perguntas": [
+      "Dá vontade de ir no sábado?",
+      "Funciona na camiseta e na placa?",
+      "Algo impede a aprovação?"
+    ],
+    "percurso": [
+      {
+        "texto": "RAMAL",
+        "fonte": "fontes/Archivo-700.ttf",
+        "titulo": "O nome digitado",
+        "nota": "Fonte pronta. Qualquer empresa pode ter esta."
+      },
+      {
+        "arquivo": "03-criacao/rotas/so-a-ida.svg",
+        "titulo": "Só a ida",
+        "nota": "Já é caminho, mas promete o que todo concorrente promete: ir."
+      },
+      {
+        "arquivo": "04-logo/principal.svg",
+        "titulo": "Ida e volta",
+        "nota": "A perna do R sai da linha, passa sob o nome e retorna, como o passeio."
+      }
+    ]
+  },
+  "contato": "ramal.exemplo",
+  "construcao": "Tudo sai de uma medida: a espessura da perna que a letra já tinha. Os vãos valem 0,85 dela."
+}

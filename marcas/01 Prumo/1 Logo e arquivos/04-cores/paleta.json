@@ -1,0 +1,199 @@
+{
+ "cores": [
+  {
+   "id": "primaria",
+   "nome": "Vermelhão",
+   "hex": "#C8402A",
+   "uso": "Símbolo, fachada e capa. A cor do pó de marcar parede e do piso de casa antiga.",
+   "proporcao": 30,
+   "pantone": "",
+   "escala": true,
+   "rgb": [
+    200,
+    64,
+    42
+   ],
+   "couche": {
+    "cmyk": [
+     0,
+     85,
+     85,
+     20
+    ],
+    "aparece": "#C64028",
+    "delta_e": 0.6
+   },
+   "offset": {
+    "cmyk": [
+     0,
+     90,
+     95,
+     15
+    ],
+    "aparece": "#C74A3E",
+    "delta_e": 4.1
+   },
+   "aviso": "chega fiel ao papel com brilho",
+   "contraste_branco": 4.97,
+   "contraste_preto": 4.22
+  },
+  {
+   "id": "fundo",
+   "nome": "Cal",
+   "hex": "#F3EEE4",
+   "uso": "Fundo de quase tudo. Parede caiada, não branco de escritório.",
+   "proporcao": 50,
+   "pantone": "",
+   "rgb": [
+    243,
+    238,
+    228
+   ],
+   "couche": {
+    "cmyk": [
+     5,
+     5,
+     10,
+     0
+    ],
+    "aparece": "#F5F1E8",
+    "delta_e": 0.8
+   },
+   "offset": {
+    "cmyk": [
+     0,
+     0,
+     5,
+     5
+    ],
+    "aparece": "#F5F3EA",
+    "delta_e": 1.8
+   },
+   "aviso": "chega fiel ao papel com brilho",
+   "contraste_branco": 1.16,
+   "contraste_preto": 18.16
+  },
+  {
+   "id": "texto",
+   "nome": "Grafite",
+   "hex": "#1C1A18",
+   "uso": "Nome, textos e fundos escuros.",
+   "proporcao": 14,
+   "pantone": "",
+   "rgb": [
+    28,
+    26,
+    24
+   ],
+   "couche": {
+    "cmyk": [
+     0,
+     0,
+     0,
+     100
+    ],
+    "aparece": "#1F1F1D",
+    "delta_e": 2.1
+   },
+   "offset": {
+    "cmyk": [
+     0,
+     0,
+     0,
+     100
+    ],
+    "aparece": "#312B26",
+    "delta_e": 6.3
+   },
+   "aviso": "quase igual no papel: só se nota lado a lado; no papel comum (sulfite, envelope) muda bastante, 6,3: peça prova",
+   "contraste_branco": 17.35,
+   "contraste_preto": 1.21
+  },
+  {
+   "id": "apoio",
+   "nome": "Massa",
+   "hex": "#B9B0A2",
+   "uso": "Linhas, legendas e áreas de apoio. Nunca em texto pequeno.",
+   "proporcao": 6,
+   "pantone": "",
+   "rgb": [
+    185,
+    176,
+    162
+   ],
+   "couche": {
+    "cmyk": [
+     32,
+     28,
+     36,
+     0
+    ],
+    "aparece": "#BBB2A4",
+    "delta_e": 0.6
+   },
+   "offset": {
+    "cmyk": [
+     0,
+     6,
+     14,
+     32
+    ],
+    "aparece": "#B9B0A1",
+    "delta_e": 0.4
+   },
+   "aviso": "chega fiel ao papel com brilho",
+   "contraste_branco": 2.14,
+   "contraste_preto": 9.79
+  }
+ ],
+ "pares": [
+  {
+   "cores": [
+    "fundo",
+    "texto"
+   ],
+   "contraste": 15.01,
+   "serve_para": "qualquer texto"
+  },
+  {
+   "cores": [
+    "texto",
+    "apoio"
+   ],
+   "contraste": 8.09,
+   "serve_para": "qualquer texto"
+  },
+  {
+   "cores": [
+    "primaria",
+    "fundo"
+   ],
+   "contraste": 4.3,
+   "serve_para": "títulos e ícones grandes"
+  },
+  {
+   "cores": [
+    "primaria",
+    "texto"
+   ],
+   "contraste": 3.49,
+   "serve_para": "títulos e ícones grandes"
+  },
+  {
+   "cores": [
+    "primaria",
+    "apoio"
+   ],
+   "contraste": 2.32,
+   "serve_para": "não usar para ler"
+  },
+  {
+   "cores": [
+    "fundo",
+    "apoio"
+   ],
+   "contraste": 1.85,
+   "serve_para": "não usar para ler"
+  }
+ ]
+}

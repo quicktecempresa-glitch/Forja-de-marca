@@ -1,0 +1,199 @@
+{
+  "nome": "Prumo",
+  "slug": "prumo",
+  "complemento": "Arquitetura e engenharia",
+  "tagline": "Do traço à chave, sem desvio",
+  "brasa": "Certeza em linha reta",
+  "frase_unica": "O único escritório que entrega projeto e obra com o mesmo responsável, do primeiro traço à chave.",
+  "publico": "Famílias que vão construir pela primeira vez e têm medo de obra que não acaba.",
+  "personalidade": [
+    "Precisos, mas não frios",
+    "Calmos, mas não lentos",
+    "Diretos, mas não secos"
+  ],
+  "conceito_logo": "O prumo pende no vazio do P e confere a própria haste.",
+  "ingredientes": [
+    "A letra P",
+    "O prumo do pedreiro"
+  ],
+  "cores": [
+    {
+      "id": "primaria",
+      "nome": "Vermelhão",
+      "hex": "#C8402A",
+      "uso": "Símbolo, fachada e capa. A cor do pó de marcar parede e do piso de casa antiga.",
+      "proporcao": 30,
+      "pantone": "",
+      "escala": true,
+      "cmyk": [
+        0,
+        85,
+        85,
+        20
+      ]
+    },
+    {
+      "id": "fundo",
+      "nome": "Cal",
+      "hex": "#F3EEE4",
+      "uso": "Fundo de quase tudo. Parede caiada, não branco de escritório.",
+      "proporcao": 50,
+      "pantone": "",
+      "cmyk": [
+        5,
+        5,
+        10,
+        0
+      ]
+    },
+    {
+      "id": "texto",
+      "nome": "Grafite",
+      "hex": "#1C1A18",
+      "uso": "Nome, textos e fundos escuros.",
+      "proporcao": 14,
+      "pantone": "",
+      "cmyk": [
+        0,
+        0,
+        0,
+        100
+      ]
+    },
+    {
+      "id": "apoio",
+      "nome": "Massa",
+      "hex": "#B9B0A2",
+      "uso": "Linhas, legendas e áreas de apoio. Nunca em texto pequeno.",
+      "proporcao": 6,
+      "pantone": "",
+      "cmyk": [
+        32,
+        28,
+        36,
+        0
+      ]
+    }
+  ],
+  "tipografia": {
+    "titulo": {
+      "familia": "Archivo Semi Expanded",
+      "peso": 700,
+      "arquivo": "fontes/Archivo-wdth-wght-112-700.ttf",
+      "uso": "Títulos, números e placas"
+    },
+    "texto": {
+      "familia": "Archivo",
+      "peso": 400,
+      "arquivo": "fontes/Archivo-400.ttf",
+      "uso": "Textos, legendas e contratos"
+    }
+  },
+  "logos": {
+    "principal": "logos/principal.svg",
+    "vertical": "logos/vertical.svg",
+    "simbolo": "logos/simbolo.svg",
+    "nome": "logos/nome.svg"
+  },
+  "versoes": {
+    "fundo_escuro": "#1C1A18",
+    "negativo": {
+      "texto": "#F3EEE4"
+    },
+    "icone": {
+      "fundo": "#C8402A",
+      "cores": {
+        "*": "#F3EEE4"
+      }
+    }
+  },
+  "area_protecao": {
+    "texto": "A largura da haste do P em todos os lados",
+    "fracao_do_simbolo": 0.34
+  },
+  "voz": {
+    "somos": [
+      "Precisos",
+      "Calmos",
+      "Diretos"
+    ],
+    "nao_somos": [
+      "Frios",
+      "Lentos",
+      "Secos"
+    ],
+    "botao": "Conte sua obra",
+    "exemplos": [
+      {
+        "antes": "Soluções completas em arquitetura",
+        "depois": "Um responsável só, do desenho à chave"
+      },
+      {
+        "antes": "Entre em contato para maiores informações",
+        "depois": "Conte a obra que você quer fazer"
+      },
+      {
+        "antes": "Houve um contratempo no cronograma",
+        "depois": "Atrasou quatro dias. Este é o novo prazo"
+      }
+    ]
+  },
+  "nao_faca": [
+    "Não gire o símbolo: prumo torto é obra errada",
+    "Não preencha o vazio do P com outra cor",
+    "Não separe as duas partes do símbolo",
+    "Não escreva o nome com outra letra",
+    "Não ponha a logo sobre foto sem uma área calma",
+    "Não troque o vermelhão por outro vermelho"
+  ],
+  "elementos": {
+    "grade": "04-logo/grade.svg",
+    "padrao": "05-sistema/padrao.svg",
+    "padrao_texto": "Os fios sempre descem da borda de cima e param em alturas diferentes. Use em capa, tapume e forro de envelope.",
+    "imagens": []
+  },
+  "estilo": {
+    "raio": 0
+  },
+  "historia": {
+    "ouvimos": [
+      "Meu cliente tem medo de obra, não de arquiteto",
+      "Eu assino o projeto e também a obra",
+      "Todo mundo usa azul e casinha"
+    ],
+    "gasto": [
+      "Telhado e casinha",
+      "Capacete e régua T",
+      "Azul-escuro com cinza"
+    ],
+    "vago": [
+      "Ferramentas do dia a dia da obra",
+      "Cor quente usada com calma",
+      "Nome em minúsculas"
+    ],
+    "perguntas": [
+      "Esta marca parece a de quem não atrasa?",
+      "Ela funciona no tapume, na placa e no perfil?",
+      "Algo aqui impede a aprovação?"
+    ],
+    "percurso": [
+      {
+        "arquivo": "03-criacao/rotas/a-simbolo.svg",
+        "titulo": "O fio",
+        "nota": "A perna do p vira o fio. De longe, lembra uma caneta."
+      },
+      {
+        "arquivo": "03-criacao/rotas/b-simbolo.svg",
+        "titulo": "A porta",
+        "nota": "Parede e porta vistas em planta. Muita empresa já usa um P assim."
+      },
+      {
+        "arquivo": "04-logo/simbolo.svg",
+        "titulo": "O miolo",
+        "nota": "O vazio do P é o próprio prumo. Ficou este."
+      }
+    ]
+  },
+  "contato": "prumo.exemplo",
+  "construcao": "O fio, a folga sob o bojo e a distância entre as partes têm a mesma medida. A ponta do peso cai exatamente na linha da haste."
+}

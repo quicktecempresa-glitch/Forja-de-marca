@@ -1,0 +1,200 @@
+{
+ "cores": [
+  {
+   "id": "primaria",
+   "nome": "Tinta",
+   "hex": "#1B1A18",
+   "uso": "Nome, textos e capas escuras.",
+   "proporcao": 25,
+   "pantone": "",
+   "escala": true,
+   "rgb": [
+    27,
+    26,
+    24
+   ],
+   "couche": {
+    "cmyk": [
+     0,
+     0,
+     0,
+     100
+    ],
+    "aparece": "#1F1F1D",
+    "delta_e": 1.7
+   },
+   "offset": {
+    "cmyk": [
+     0,
+     0,
+     0,
+     100
+    ],
+    "aparece": "#312B26",
+    "delta_e": 6.7
+   },
+   "aviso": "chega fiel ao papel com brilho; no papel comum (sulfite, envelope) muda bastante, 6,7: peça prova",
+   "contraste_branco": 17.39,
+   "contraste_preto": 1.21
+  },
+  {
+   "id": "linha",
+   "nome": "Linha",
+   "hex": "#D8402B",
+   "uso": "Os pontos da costura, fundos de destaque. A linha encerada que aparece na dobra.",
+   "proporcao": 15,
+   "pantone": "",
+   "escala": true,
+   "rgb": [
+    216,
+    64,
+    43
+   ],
+   "couche": {
+    "cmyk": [
+     0,
+     85,
+     85,
+     10
+    ],
+    "aparece": "#D7432B",
+    "delta_e": 0.6
+   },
+   "offset": {
+    "cmyk": [
+     0,
+     90,
+     100,
+     5
+    ],
+    "aparece": "#DB493D",
+    "delta_e": 3.6
+   },
+   "aviso": "chega fiel ao papel com brilho",
+   "contraste_branco": 4.48,
+   "contraste_preto": 4.69
+  },
+  {
+   "id": "fundo",
+   "nome": "Miolo",
+   "hex": "#F3F0E8",
+   "uso": "Fundo de quase tudo. Papel sem branqueador.",
+   "proporcao": 55,
+   "pantone": "",
+   "rgb": [
+    243,
+    240,
+    232
+   ],
+   "couche": {
+    "cmyk": [
+     5,
+     5,
+     10,
+     0
+    ],
+    "aparece": "#F5F1E8",
+    "delta_e": 0.6
+   },
+   "offset": {
+    "cmyk": [
+     0,
+     0,
+     5,
+     5
+    ],
+    "aparece": "#F5F3EA",
+    "delta_e": 0.9
+   },
+   "aviso": "chega fiel ao papel com brilho",
+   "contraste_branco": 1.14,
+   "contraste_preto": 18.44
+  },
+  {
+   "id": "apoio",
+   "nome": "Papelão",
+   "hex": "#A08F78",
+   "uso": "Linhas e legendas grandes.",
+   "proporcao": 5,
+   "pantone": "",
+   "rgb": [
+    160,
+    143,
+    120
+   ],
+   "couche": {
+    "cmyk": [
+     40,
+     40,
+     50,
+     10
+    ],
+    "aparece": "#9E8D7A",
+    "delta_e": 1.7
+   },
+   "offset": {
+    "cmyk": [
+     0,
+     15,
+     30,
+     45
+    ],
+    "aparece": "#9C8C76",
+    "delta_e": 1.2
+   },
+   "aviso": "chega fiel ao papel com brilho",
+   "contraste_branco": 3.14,
+   "contraste_preto": 6.69
+  }
+ ],
+ "pares": [
+  {
+   "cores": [
+    "primaria",
+    "fundo"
+   ],
+   "contraste": 15.27,
+   "serve_para": "qualquer texto"
+  },
+  {
+   "cores": [
+    "primaria",
+    "apoio"
+   ],
+   "contraste": 5.54,
+   "serve_para": "qualquer texto"
+  },
+  {
+   "cores": [
+    "linha",
+    "fundo"
+   ],
+   "contraste": 3.93,
+   "serve_para": "títulos e ícones grandes"
+  },
+  {
+   "cores": [
+    "primaria",
+    "linha"
+   ],
+   "contraste": 3.88,
+   "serve_para": "títulos e ícones grandes"
+  },
+  {
+   "cores": [
+    "fundo",
+    "apoio"
+   ],
+   "contraste": 2.75,
+   "serve_para": "não usar para ler"
+  },
+  {
+   "cores": [
+    "linha",
+    "apoio"
+   ],
+   "contraste": 1.43,
+   "serve_para": "não usar para ler"
+  }
+ ]
+}

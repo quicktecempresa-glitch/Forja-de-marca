@@ -1,0 +1,181 @@
+{
+  "nome": "Farol",
+  "slug": "farol",
+  "complemento": "Internet de bairro",
+  "tagline": "Caiu a noite, não caiu a internet.",
+  "brasa": "Luz que não pisca",
+  "frase_unica": "Internet que não cai, com técnico do bairro.",
+  "publico": "Casas e comércios do bairro que já trocaram de provedor duas vezes.",
+  "personalidade": [
+    "Firmes, mas não duros",
+    "Presentes, mas não insistentes",
+    "Simples, mas não vagos"
+  ],
+  "conceito_logo": "O l do nome é o próprio farol, com a luz acesa em cima.",
+  "ingredientes": [
+    "A letra l",
+    "O farol"
+  ],
+  "cores": [
+    {
+      "id": "primaria",
+      "nome": "Mar",
+      "hex": "#14213D",
+      "uso": "Torre, fundos e uniforme.",
+      "proporcao": 35,
+      "escala": true,
+      "cmyk": [
+        85,
+        60,
+        10,
+        75
+      ]
+    },
+    {
+      "id": "texto",
+      "nome": "Mar fundo",
+      "hex": "#0F1A30",
+      "uso": "Nome e textos.",
+      "proporcao": 10,
+      "cmyk": [
+        90,
+        65,
+        20,
+        85
+      ]
+    },
+    {
+      "id": "destaque",
+      "nome": "Lâmpada",
+      "hex": "#F2C230",
+      "uso": "Fundo de destaque e a torre à noite.",
+      "proporcao": 25,
+      "escala": true,
+      "cmyk": [
+        5,
+        25,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "fundo",
+      "nome": "Névoa",
+      "hex": "#F4F6F8",
+      "uso": "Fundo de quase tudo.",
+      "proporcao": 30,
+      "cmyk": [
+        5,
+        5,
+        5,
+        0
+      ]
+    }
+  ],
+  "tipografia": {
+    "titulo": {
+      "familia": "Outfit",
+      "peso": 700,
+      "arquivo": "fontes/Outfit-700.ttf",
+      "uso": "Títulos e placas"
+    },
+    "texto": {
+      "familia": "Outfit",
+      "peso": 400,
+      "arquivo": "fontes/Outfit-400.ttf",
+      "uso": "Textos e avisos"
+    }
+  },
+  "logos": {
+    "principal": "logos/principal.svg",
+    "simbolo": "logos/simbolo.svg",
+    "favicon": "logos/favicon.svg"
+  },
+  "versoes": {
+    "fundo_escuro": "#14213D",
+    "negativo": {
+      "texto": "#F4F6F8",
+      "primaria": "#F2C230"
+    },
+    "icone": {
+      "fundo": "#14213D",
+      "cores": {
+        "*": "#F2C230"
+      }
+    }
+  },
+  "area_protecao": {
+    "texto": "",
+    "fracao_do_simbolo": 0.5
+  },
+  "voz": {
+    "somos": [
+      "Firmes",
+      "Presentes",
+      "Simples"
+    ],
+    "nao_somos": [
+      "Técnicos demais",
+      "Apressados"
+    ],
+    "botao": "Ver se chega aí",
+    "exemplos": [
+      {
+        "antes": "Conectividade de alta performance",
+        "depois": "Três pessoas na chamada, e ninguém trava"
+      },
+      {
+        "antes": "Nossa equipe está averiguando",
+        "depois": "O Beto já está no poste. Volta até as dez"
+      }
+    ]
+  },
+  "nao_faca": [],
+  "elementos": {
+    "grade": "",
+    "padrao": "",
+    "imagens": []
+  },
+  "estilo": {
+    "raio": 0
+  },
+  "historia": {
+    "ouvimos": [
+      "O problema não é velocidade, é queda",
+      "O técnico mora aqui"
+    ],
+    "gasto": [
+      "Ondinhas de wi-fi",
+      "Globo e foguete",
+      "Azul com roxo"
+    ],
+    "vago": [
+      "O mar, o farol",
+      "Amarelo de lâmpada",
+      "Nome em minúsculas"
+    ],
+    "perguntas": [
+      "Parece que não cai?",
+      "Lê farol de longe?"
+    ],
+    "percurso": [
+      {
+        "texto": "farol",
+        "fonte": "fontes/Outfit-700.ttf",
+        "titulo": "O nome digitado",
+        "nota": "Fonte pronta. Serve para qualquer empresa."
+      },
+      {
+        "arquivo": "03-criacao/rotas/torre-ao-lado.svg",
+        "titulo": "A torre ao lado",
+        "nota": "Diz farol duas vezes: no nome e no desenho."
+      },
+      {
+        "arquivo": "04-logo/principal.svg",
+        "titulo": "A torre é a letra",
+        "nota": "O l vira o farol. Uma coisa só."
+      }
+    ]
+  },
+  "contato": "@exemplo.exemplo"
+}

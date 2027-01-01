@@ -1,0 +1,182 @@
+{
+  "nome": "Clínica Veterinária São Francisco",
+  "slug": "clinica-veterinaria-sao-francisco",
+  "complemento": "",
+  "tagline": "A gente vai até onde ele se recupera",
+  "brasa": "Cuidado que volta para casa",
+  "frase_unica": "A clínica do bairro que acompanha o animal em casa depois da cirurgia.",
+  "publico": "Famílias do bairro com cachorro ou gato idoso, que têm medo da volta para casa.",
+  "personalidade": [
+    "Próximos, mas não melosos",
+    "Calmos, mas não lentos",
+    "Exatos, mas não frios"
+  ],
+  "conceito_logo": "O C de clínica é um bicho enrolado, dormindo em casa enquanto se recupera.",
+  "ingredientes": [
+    "A letra C",
+    "Um bicho dormindo"
+  ],
+  "cores": [
+    {
+      "id": "primaria",
+      "nome": "Mata",
+      "hex": "#1F6F5C",
+      "uso": "Símbolo, fachada e uniforme.",
+      "proporcao": 30,
+      "escala": true,
+      "cmyk": [
+        85,
+        25,
+        60,
+        30
+      ]
+    },
+    {
+      "id": "fundo",
+      "nome": "Gaze",
+      "hex": "#F4F1E8",
+      "uso": "Fundo de quase tudo.",
+      "proporcao": 45,
+      "cmyk": [
+        5,
+        5,
+        10,
+        0
+      ]
+    },
+    {
+      "id": "texto",
+      "nome": "Noite",
+      "hex": "#12312A",
+      "uso": "Nome, textos e fundos escuros.",
+      "proporcao": 13,
+      "cmyk": [
+        90,
+        50,
+        70,
+        70
+      ]
+    },
+    {
+      "id": "destaque",
+      "nome": "Coleira",
+      "hex": "#F2A65A",
+      "uso": "Detalhe quente: etiqueta, aviso, medalha.",
+      "proporcao": 12,
+      "escala": true,
+      "cmyk": [
+        5,
+        40,
+        70,
+        0
+      ]
+    }
+  ],
+  "tipografia": {
+    "titulo": {
+      "familia": "Nunito",
+      "peso": 800,
+      "arquivo": "fontes/Nunito-800.ttf",
+      "uso": "Títulos e placas"
+    },
+    "texto": {
+      "familia": "Nunito",
+      "peso": 400,
+      "arquivo": "fontes/Nunito-400.ttf",
+      "uso": "Textos e avisos"
+    }
+  },
+  "logos": {
+    "principal": "logos/principal.svg",
+    "vertical": "logos/vertical.svg",
+    "simbolo": "logos/simbolo.svg"
+  },
+  "versoes": {
+    "fundo_escuro": "#12312A",
+    "negativo": {
+      "texto": "#F4F1E8",
+      "primaria": "#F2A65A"
+    },
+    "icone": {
+      "fundo": "#1F6F5C",
+      "cores": {
+        "*": "#F4F1E8"
+      }
+    }
+  },
+  "area_protecao": {
+    "texto": "",
+    "fracao_do_simbolo": 0.5
+  },
+  "voz": {
+    "somos": [
+      "Próximos",
+      "Calmos",
+      "Exatos"
+    ],
+    "nao_somos": [
+      "Melosos",
+      "Alarmistas"
+    ],
+    "botao": "Marcar consulta",
+    "exemplos": [
+      {
+        "antes": "Pós-operatório humanizado",
+        "depois": "Amanhã a gente passa aí para ver o curativo"
+      },
+      {
+        "antes": "Seu pet merece o melhor",
+        "depois": "Ele dorme em casa. A gente liga às oito"
+      }
+    ]
+  },
+  "nao_faca": [],
+  "elementos": {
+    "grade": "",
+    "padrao": "",
+    "imagens": []
+  },
+  "estilo": {
+    "raio": 0,
+    "foco": "baixo direita"
+  },
+  "historia": {
+    "ouvimos": [
+      "O medo maior é a volta para casa",
+      "A maioria dos pacientes é idosa"
+    ],
+    "gasto": [
+      "Pata com coração",
+      "Cruz com cachorro e gato",
+      "Azul-claro"
+    ],
+    "vago": [
+      "O descanso em casa",
+      "Verde fechado",
+      "Bicho calmo, sem sorriso"
+    ],
+    "perguntas": [
+      "Passa calma?",
+      "Funciona na fachada e na coleira?"
+    ],
+    "percurso": [
+      {
+        "texto": "C",
+        "fonte": "fontes/Nunito-800.ttf",
+        "titulo": "A inicial",
+        "nota": "Só uma letra. Ainda não diz nada."
+      },
+      {
+        "arquivo": "03-criacao/rotas/casa-com-orelhas.svg",
+        "titulo": "Casa com orelhas",
+        "nota": "Diz casa e bicho, mas parece uma máscara."
+      },
+      {
+        "arquivo": "04-logo/simbolo.svg",
+        "titulo": "O C que dorme",
+        "nota": "A letra é o corpo enrolado. A cabeça descansa nele."
+      }
+    ]
+  },
+  "contato": "@exemplo.exemplo"
+}

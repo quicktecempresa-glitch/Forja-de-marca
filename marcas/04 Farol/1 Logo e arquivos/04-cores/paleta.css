@@ -1,0 +1,30 @@
+:root {
+  --cor-primaria: #14213D; /* Mar */
+  --cor-texto: #0F1A30; /* Mar fundo */
+  --cor-destaque: #F2C230; /* Lâmpada */
+  --cor-fundo: #F4F6F8; /* Névoa */
+  --primaria-50: #F4F7FD;
+  --primaria-100: #E9EDF4;
+  --primaria-200: #D6DBE5;
+  --primaria-300: #BEC4D1;
+  --primaria-400: #A3ABBB;
+  --primaria-500: #8791A5;
+  --primaria-600: #6B768D;
+  --primaria-700: #505C76;
+  --primaria-800: #36435F;
+  --primaria-900: #1F2D4A;
+  --primaria-950: #14213D;
+  --destaque-50: #FFF6E1;
+  --destaque-100: #F9ECCB;
+  --destaque-200: #FED66E;
+  --destaque-300: #F2C230;
+  --destaque-400: #D1A409;
+  --destaque-500: #B18B05;
+  --destaque-600: #917101;
+  --destaque-700: #725800;
+  --destaque-800: #554100;
+  --destaque-900: #3A2C00;
+  --destaque-950: #211700;
+  --fonte-titulo: "Outfit", system-ui, sans-serif;
+  --fonte-texto: "Outfit", system-ui, sans-serif;
+}

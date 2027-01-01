@@ -1,0 +1,172 @@
+{
+  "nome": "Tomo",
+  "slug": "tomo",
+  "complemento": "livros de arte",
+  "tagline": "Poucos exemplares. Todos costurados.",
+  "brasa": "Livro que se costura",
+  "frase_unica": "A Tomo é a editora que costura à mão livros de arte em tiragem pequena, para quem guarda o livro como guarda a obra.",
+  "publico": "Quem compra livro de arte para ficar com ele, e artistas que querem ver a obra bem impressa.",
+  "personalidade": [
+    "Pacientes, mas não lentos",
+    "Exatos, mas não frios",
+    "Discretos, mas não tímidos"
+  ],
+  "conceito_logo": "A haste do T é a lombada. Os três trechos são os pontos da costura.",
+  "ingredientes": [
+    "A haste do T",
+    "Os pontos da costura"
+  ],
+  "cores": [
+    {
+      "id": "primaria",
+      "nome": "Tinta",
+      "hex": "#1B1A18",
+      "uso": "Nome, textos e capas escuras.",
+      "proporcao": 25,
+      "pantone": "",
+      "escala": true,
+      "cmyk": [
+        0,
+        0,
+        0,
+        100
+      ]
+    },
+    {
+      "id": "linha",
+      "nome": "Linha",
+      "hex": "#D8402B",
+      "uso": "Os pontos da costura, fundos de destaque. A linha encerada que aparece na dobra.",
+      "proporcao": 15,
+      "pantone": "",
+      "escala": true,
+      "cmyk": [
+        0,
+        85,
+        85,
+        10
+      ]
+    },
+    {
+      "id": "fundo",
+      "nome": "Miolo",
+      "hex": "#F3F0E8",
+      "uso": "Fundo de quase tudo. Papel sem branqueador.",
+      "proporcao": 55,
+      "pantone": "",
+      "cmyk": [
+        5,
+        5,
+        10,
+        0
+      ]
+    },
+    {
+      "id": "apoio",
+      "nome": "Papelão",
+      "hex": "#A08F78",
+      "uso": "Linhas e legendas grandes.",
+      "proporcao": 5,
+      "pantone": "",
+      "cmyk": [
+        40,
+        40,
+        50,
+        10
+      ]
+    }
+  ],
+  "tipografia": {
+    "titulo": {
+      "familia": "Hanken Grotesk",
+      "peso": 700,
+      "arquivo": "fontes/HankenGrotesk-700.ttf",
+      "uso": "Títulos e capas"
+    },
+    "texto": {
+      "familia": "Hanken Grotesk",
+      "peso": 400,
+      "arquivo": "fontes/HankenGrotesk-400.ttf",
+      "uso": "Textos e fichas"
+    }
+  },
+  "logos": {
+    "principal": "logos/principal.svg",
+    "simbolo": "logos/simbolo.svg",
+    "favicon": "logos/favicon.svg"
+  },
+  "versoes": {
+    "negativo": {
+      "primaria": "#FFFFFF"
+    },
+    "fundo_escuro": "#1B1A18"
+  },
+  "area_protecao": {
+    "texto": "",
+    "fracao_do_simbolo": 0.5
+  },
+  "voz": {
+    "somos": [
+      "Concretos: papel, linha, número de exemplares"
+    ],
+    "nao_somos": [
+      "Eruditos para impressionar"
+    ],
+    "exemplos": [
+      {
+        "antes": "",
+        "depois": "São 200 exemplares. Este é o 41."
+      }
+    ]
+  },
+  "nao_faca": [],
+  "elementos": {
+    "grade": "",
+    "padrao": "",
+    "imagens": []
+  },
+  "estilo": {
+    "raio": 0,
+    "foco": ""
+  },
+  "historia": {
+    "ouvimos": [
+      "Livro de arte em tiragem pequena",
+      "Costurado à mão",
+      "Só o nome, sem desenho ao lado"
+    ],
+    "gasto": [
+      "Livro aberto",
+      "Pena e tinteiro",
+      "Serifa fina em preto"
+    ],
+    "vago": [
+      "A lombada",
+      "A linha aparente",
+      "O número do exemplar"
+    ],
+    "perguntas": [
+      "Parece livro feito para durar?",
+      "Funciona na lombada?"
+    ],
+    "percurso": [
+      {
+        "texto": "Tomo",
+        "fonte": "fontes/HankenGrotesk-700.ttf",
+        "titulo": "O nome digitado",
+        "nota": "Fonte pronta. Qualquer editora pode ter esta."
+      },
+      {
+        "arquivo": "03-criacao/rotas/dois-cadernos.svg",
+        "titulo": "Dois cadernos no m",
+        "nota": "Bonito de perto, mas quem lê rápido lê Tonno."
+      },
+      {
+        "arquivo": "04-logo/principal.svg",
+        "titulo": "A lombada costurada",
+        "nota": "A haste do T vira os pontos da costura. O nome continua fácil de ler."
+      }
+    ]
+  },
+  "contato": ""
+}

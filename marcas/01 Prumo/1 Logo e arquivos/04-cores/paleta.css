@@ -1,0 +1,19 @@
+:root {
+  --cor-primaria: #C8402A; /* Vermelhão */
+  --cor-fundo: #F3EEE4; /* Cal */
+  --cor-texto: #1C1A18; /* Grafite */
+  --cor-apoio: #B9B0A2; /* Massa */
+  --primaria-50: #FFF4F2;
+  --primaria-100: #FFE7E2;
+  --primaria-200: #FDCEC4;
+  --primaria-300: #FCAD9D;
+  --primaria-400: #FA846E;
+  --primaria-500: #E4624B;
+  --primaria-600: #C8402A;
+  --primaria-700: #A62510;
+  --primaria-800: #801000;
+  --primaria-900: #5A0900;
+  --primaria-950: #380000;
+  --fonte-titulo: "Archivo Semi Expanded", system-ui, sans-serif;
+  --fonte-texto: "Archivo", system-ui, sans-serif;
+}

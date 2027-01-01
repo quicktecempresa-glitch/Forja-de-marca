@@ -1,0 +1,37 @@
+﻿Farol: PACOTE DA MARCA
+========================================
+
+QUAL ARQUIVO EU USO?
+
+  Site, sistema, e-mail         01-tela > svg  (ou png)
+  Instagram, WhatsApp, slides   01-tela > png
+  Word, documento simples       01-tela > jpg  (já vem com fundo)
+  Cartão, panfleto, banner      02-impressao > pdf   (mande este para a gráfica)
+  Bordado, recorte, carimbo     02-impressao > eps   (ou o pdf)
+  Foto de perfil                03-icones > farol_foto-de-perfil_1080.png
+  Ícone do site e do app        03-icones > favicon e icone-...
+  Registro no INPI              07-registro-inpi
+  Designer que vai continuar    08-editavel
+
+
+O QUE SIGNIFICAM OS NOMES
+
+  principal   símbolo e nome juntos. Na dúvida, use esta.
+  simbolo     quando o nome já está por perto: perfil, app, etiqueta.
+
+  cor         cores da marca, para fundo claro
+  negativo    para fundo escuro
+  preto       uma tinta só, fundo claro
+  branco      uma tinta só, fundo escuro (o arquivo parece vazio em tela branca: é normal)
+
+  rgb / tela        cor de luz, para telas
+  cmyk / impressao  cor de tinta, para gráfica
+
+
+TRÊS CUIDADOS
+
+  1. Não estique, não gire e não troque as cores da logo.
+  2. Deixe espaço livre em volta dela. A medida está no manual.
+  3. Antes de imprimir muita quantidade, peça uma prova de cor à gráfica.
+
+Regras completas, cores, letras e exemplos: 06-manual.

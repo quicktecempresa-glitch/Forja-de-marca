@@ -1,0 +1,30 @@
+:root {
+  --cor-primaria: #2A211C; /* Dormente */
+  --cor-destaque: #F4B41A; /* Sinaleira */
+  --cor-fundo: #F6EFDF; /* Bilhete */
+  --cor-apoio: #A39C8E; /* Brita */
+  --primaria-50: #F8F6F5;
+  --primaria-100: #EFECEB;
+  --primaria-200: #DDDAD8;
+  --primaria-300: #C7C3C1;
+  --primaria-400: #AFA9A6;
+  --primaria-500: #968F8C;
+  --primaria-600: #7C7470;
+  --primaria-700: #635A56;
+  --primaria-800: #4B423D;
+  --primaria-900: #2A211C;
+  --primaria-950: #1F1611;
+  --destaque-50: #FFF6E6;
+  --destaque-100: #FCEBCC;
+  --destaque-200: #FED486;
+  --destaque-300: #F4B41A;
+  --destaque-400: #D9A014;
+  --destaque-500: #B9870B;
+  --destaque-600: #986E03;
+  --destaque-700: #785500;
+  --destaque-800: #583F05;
+  --destaque-900: #3D2A01;
+  --destaque-950: #231500;
+  --fonte-titulo: "Archivo", system-ui, sans-serif;
+  --fonte-texto: "Archivo", system-ui, sans-serif;
+}

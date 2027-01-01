@@ -1,0 +1,30 @@
+:root {
+  --cor-primaria: #1F6F5C; /* Mata */
+  --cor-fundo: #F4F1E8; /* Gaze */
+  --cor-texto: #12312A; /* Noite */
+  --cor-destaque: #F2A65A; /* Coleira */
+  --primaria-50: #E0FFF5;
+  --primaria-100: #D2F6EA;
+  --primaria-200: #BDE5D8;
+  --primaria-300: #A1D0C1;
+  --primaria-400: #82B8A7;
+  --primaria-500: #619F8D;
+  --primaria-600: #3D8572;
+  --primaria-700: #1F6F5C;
+  --primaria-800: #045040;
+  --primaria-900: #02372B;
+  --primaria-950: #001E17;
+  --destaque-50: #FFF5EC;
+  --destaque-100: #FEE8D5;
+  --destaque-200: #FED1A9;
+  --destaque-300: #F2A65A;
+  --destaque-400: #E3984B;
+  --destaque-500: #C2803D;
+  --destaque-600: #9F682F;
+  --destaque-700: #7E5121;
+  --destaque-800: #5E3A14;
+  --destaque-900: #422709;
+  --destaque-950: #261301;
+  --fonte-titulo: "Nunito", system-ui, sans-serif;
+  --fonte-texto: "Nunito", system-ui, sans-serif;
+}

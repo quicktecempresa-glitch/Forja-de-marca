@@ -1,0 +1,165 @@
+{
+  "nome": "Broa",
+  "slug": "broa",
+  "complemento": "Padaria de milho",
+  "tagline": "Assada três vezes por dia.",
+  "brasa": "Milho com casca",
+  "frase_unica": "Broa de milho crioulo, assada três vezes por dia.",
+  "publico": "Quem passa na padaria todo dia e sabe a hora da fornada.",
+  "personalidade": [
+    "Generosos, mas não exagerados",
+    "Simples, mas não comuns",
+    "Rápidos, mas não apressados"
+  ],
+  "conceito_logo": "O o é a própria broa, com os três cortes da casca.",
+  "ingredientes": [
+    "A letra o",
+    "A broa saindo do forno"
+  ],
+  "cores": [
+    {
+      "id": "primaria",
+      "nome": "Fubá",
+      "hex": "#F4B92F",
+      "uso": "Fundo da marca",
+      "proporcao": 55,
+      "escala": true,
+      "cmyk": [
+        5,
+        30,
+        85,
+        0
+      ]
+    },
+    {
+      "id": "texto",
+      "nome": "Casca",
+      "hex": "#3B1A10",
+      "uso": "Nome e textos",
+      "proporcao": 20,
+      "cmyk": [
+        30,
+        75,
+        75,
+        85
+      ]
+    },
+    {
+      "id": "fundo",
+      "nome": "Miolo",
+      "hex": "#FFF6DF",
+      "uso": "Papel e embalagem",
+      "proporcao": 25,
+      "cmyk": [
+        5,
+        5,
+        15,
+        0
+      ]
+    }
+  ],
+  "tipografia": {
+    "titulo": {
+      "familia": "Baloo 2",
+      "peso": 700,
+      "arquivo": "fontes/Baloo2-700.ttf",
+      "uso": "Títulos e placas"
+    },
+    "texto": {
+      "familia": "Nunito",
+      "peso": 400,
+      "arquivo": "fontes/Nunito-400.ttf",
+      "uso": "Textos e avisos"
+    }
+  },
+  "logos": {
+    "principal": "logos/principal.svg",
+    "favicon": "logos/favicon.svg"
+  },
+  "versoes": {
+    "fundo_escuro": "#3B1A10",
+    "negativo": {
+      "texto": "#FFF6DF"
+    },
+    "icone": {
+      "fundo": "#F4B92F",
+      "cores": {
+        "*": "#3B1A10"
+      }
+    }
+  },
+  "area_protecao": {
+    "texto": "A altura de meio o em todos os lados",
+    "fracao_do_simbolo": 0.35
+  },
+  "voz": {
+    "somos": [
+      "Generosos",
+      "Simples",
+      "Rápidos"
+    ],
+    "nao_somos": [
+      "Gourmet",
+      "Infantis"
+    ],
+    "botao": "Ver a próxima fornada",
+    "exemplos": [
+      {
+        "antes": "Produtos artesanais selecionados",
+        "depois": "Saiu agora. Cuidado que está quente"
+      },
+      {
+        "antes": "Aceitamos encomendas",
+        "depois": "Guarde a sua: a das cinco acaba às cinco e vinte"
+      }
+    ]
+  },
+  "nao_faca": [],
+  "elementos": {
+    "grade": "",
+    "padrao": "",
+    "imagens": []
+  },
+  "estilo": {
+    "raio": 0
+  },
+  "historia": {
+    "ouvimos": [
+      "A broa acaba antes de esfriar",
+      "O milho é crioulo"
+    ],
+    "gasto": [
+      "Espiga e trigo",
+      "Chapéu de padeiro",
+      "Carimbo retrô"
+    ],
+    "vago": [
+      "A casca rachada",
+      "Amarelo de fubá cheio",
+      "Nome curto e gordo"
+    ],
+    "perguntas": [
+      "Dá fome?",
+      "Funciona no saco de papel?"
+    ],
+    "percurso": [
+      {
+        "texto": "broa",
+        "fonte": "03-criacao/f/Chango-400.ttf",
+        "titulo": "O nome digitado",
+        "nota": "Gordo e redondo, mas ainda é fonte pronta."
+      },
+      {
+        "arquivo": "04-logo/favicon.svg",
+        "titulo": "A broa de verdade",
+        "nota": "Oval, casca escura e três cortes da faca."
+      },
+      {
+        "arquivo": "04-logo/principal.svg",
+        "titulo": "A broa é a letra",
+        "nota": "Ela entra no lugar do o. O nome já mostra o produto."
+      }
+    ]
+  },
+  "contato": "@broa.exemplo"
+}

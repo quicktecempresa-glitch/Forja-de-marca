@@ -1,0 +1,196 @@
+{
+ "cores": [
+  {
+   "id": "primaria",
+   "nome": "Mar",
+   "hex": "#14213D",
+   "uso": "Torre, fundos e uniforme.",
+   "proporcao": 35,
+   "escala": true,
+   "rgb": [
+    20,
+    33,
+    61
+   ],
+   "couche": {
+    "cmyk": [
+     85,
+     60,
+     10,
+     75
+    ],
+    "aparece": "#162641",
+    "delta_e": 2.1
+   },
+   "offset": {
+    "cmyk": [
+     90,
+     50,
+     15,
+     80
+    ],
+    "aparece": "#283040",
+    "delta_e": 7.0
+   },
+   "aviso": "quase igual no papel: só se nota lado a lado; no papel comum (sulfite, envelope) muda bastante, 7,0: peça prova",
+   "contraste_branco": 15.97,
+   "contraste_preto": 1.31
+  },
+  {
+   "id": "texto",
+   "nome": "Mar fundo",
+   "hex": "#0F1A30",
+   "uso": "Nome e textos.",
+   "proporcao": 10,
+   "rgb": [
+    15,
+    26,
+    48
+   ],
+   "couche": {
+    "cmyk": [
+     90,
+     65,
+     20,
+     85
+    ],
+    "aparece": "#0C192E",
+    "delta_e": 1.1
+   },
+   "offset": {
+    "cmyk": [
+     85,
+     50,
+     25,
+     90
+    ],
+    "aparece": "#25272F",
+    "delta_e": 8.4
+   },
+   "aviso": "chega fiel ao papel com brilho; no papel comum (sulfite, envelope) muda bastante, 8,4: peça prova",
+   "contraste_branco": 17.34,
+   "contraste_preto": 1.21
+  },
+  {
+   "id": "destaque",
+   "nome": "Lâmpada",
+   "hex": "#F2C230",
+   "uso": "Fundo de destaque e a torre à noite.",
+   "proporcao": 25,
+   "escala": true,
+   "rgb": [
+    242,
+    194,
+    48
+   ],
+   "couche": {
+    "cmyk": [
+     5,
+     25,
+     90,
+     0
+    ],
+    "aparece": "#F4C124",
+    "delta_e": 0.9
+   },
+   "offset": {
+    "cmyk": [
+     0,
+     15,
+     95,
+     5
+    ],
+    "aparece": "#F3C62A",
+    "delta_e": 1.5
+   },
+   "aviso": "chega fiel ao papel com brilho",
+   "contraste_branco": 1.68,
+   "contraste_preto": 12.53
+  },
+  {
+   "id": "fundo",
+   "nome": "Névoa",
+   "hex": "#F4F6F8",
+   "uso": "Fundo de quase tudo.",
+   "proporcao": 30,
+   "rgb": [
+    244,
+    246,
+    248
+   ],
+   "couche": {
+    "cmyk": [
+     5,
+     5,
+     5,
+     0
+    ],
+    "aparece": "#F4F2F1",
+    "delta_e": 2.5
+   },
+   "offset": {
+    "cmyk": [
+     0,
+     0,
+     0,
+     5
+    ],
+    "aparece": "#F4F4F4",
+    "delta_e": 1.4
+   },
+   "aviso": "quase igual no papel: só se nota lado a lado",
+   "contraste_branco": 1.08,
+   "contraste_preto": 19.38
+  }
+ ],
+ "pares": [
+  {
+   "cores": [
+    "texto",
+    "fundo"
+   ],
+   "contraste": 16.01,
+   "serve_para": "qualquer texto"
+  },
+  {
+   "cores": [
+    "primaria",
+    "fundo"
+   ],
+   "contraste": 14.74,
+   "serve_para": "qualquer texto"
+  },
+  {
+   "cores": [
+    "texto",
+    "destaque"
+   ],
+   "contraste": 10.35,
+   "serve_para": "qualquer texto"
+  },
+  {
+   "cores": [
+    "primaria",
+    "destaque"
+   ],
+   "contraste": 9.53,
+   "serve_para": "qualquer texto"
+  },
+  {
+   "cores": [
+    "destaque",
+    "fundo"
+   ],
+   "contraste": 1.55,
+   "serve_para": "não usar para ler"
+  },
+  {
+   "cores": [
+    "primaria",
+    "texto"
+   ],
+   "contraste": 1.09,
+   "serve_para": "não usar para ler"
+  }
+ ]
+}

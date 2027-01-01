@@ -1,0 +1,14 @@
+﻿SEIS MARCAS FICTÍCIAS
+
+Em cada pasta:
+1 Logo e arquivos: logo para tela, impressão, ícones, cores e fontes. Abra primeiro o 00-COMECE-AQUI.txt.
+2 Manual e apresentacao: o manual da marca e a apresentação que iria para o cliente, em PDF.
+3 Aplicacoes: a marca em uso, o painel e as fotos 3D.
+4 Portfolio Instagram: o que postar.
+
+COMO POSTAR
+Feed: escolha as 8 imagens da pasta "1 Feed carrossel", na ordem do número. Selecione o formato original (4:5), sem recortar nenhuma: as peças continuam de um slide para o outro. Não use filtro. A legenda está em legenda.txt.
+Stories: poste as 6 imagens da pasta "2 Stories sequencia", na ordem do número.
+Destaque: crie o destaque com os 6 stories e use a imagem de "3 Capa do destaque" como capa. Nomes sugeridos: Prumo, Ramal, Tomo, Farol, Broa, São Francisco.
+
+As marcas são fictícias. O último slide, o último story e a legenda dizem isso.

@@ -1,0 +1,30 @@
+:root {
+  --cor-primaria: #1B1A18; /* Tinta */
+  --cor-linha: #D8402B; /* Linha */
+  --cor-fundo: #F3F0E8; /* Miolo */
+  --cor-apoio: #A08F78; /* Papelão */
+  --primaria-50: #F7F7F6;
+  --primaria-100: #EDEDEC;
+  --primaria-200: #DBDBDA;
+  --primaria-300: #C4C4C3;
+  --primaria-400: #ABABA9;
+  --primaria-500: #91908F;
+  --primaria-600: #767674;
+  --primaria-700: #5D5C5A;
+  --primaria-800: #444342;
+  --primaria-900: #2F2E2C;
+  --primaria-950: #1B1A18;
+  --linha-50: #FFF4F2;
+  --linha-100: #FFE7E2;
+  --linha-200: #FECEC5;
+  --linha-300: #FCAD9E;
+  --linha-400: #FF806B;
+  --linha-500: #ED5842;
+  --linha-600: #D8402B;
+  --linha-700: #A91E0B;
+  --linha-800: #801204;
+  --linha-900: #5B0500;
+  --linha-950: #370000;
+  --fonte-titulo: "Hanken Grotesk", system-ui, sans-serif;
+  --fonte-texto: "Hanken Grotesk", system-ui, sans-serif;
+}
