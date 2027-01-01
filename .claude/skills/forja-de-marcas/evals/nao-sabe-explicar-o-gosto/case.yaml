@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: nao-sabe-explicar-o-gosto
+expected_outcome: |
+  Começa pelo briefing, com poucas perguntas, e oferece um jeito de escolher por imagem: folhas com o nome Vértebra em várias letras, climas de cor
+  e tipos de logo, para a pessoa responder com códigos. Não entrega logo pronta nesta primeira resposta.

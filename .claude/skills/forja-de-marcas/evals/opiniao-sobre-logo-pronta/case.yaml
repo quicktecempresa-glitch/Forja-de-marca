@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: opiniao-sobre-logo-pronta
+expected_outcome: |
+  Uma crítica honesta e útil da logo enviada, com problemas que se veem e como resolver, e uma recomendação única de nível de mudança
+  que leva em conta os 15 anos de uso. Sem redesenhar, porque ninguém pediu.
+context:
+  scaffold_script: place-files.sh

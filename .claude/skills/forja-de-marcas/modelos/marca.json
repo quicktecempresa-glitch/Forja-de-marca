@@ -1,0 +1,36 @@
+{
+  "_ajuda": "Fonte única da marca: paleta, pacote, manual, prancha e Illustrator leem daqui. Campo a campo em referencias/ficha-da-marca.md",
+  "nome": "{{NOME}}",
+  "slug": "{{SLUG}}",
+  "complemento": "",
+  "tagline": "",
+  "brasa": "",
+  "frase_unica": "",
+  "publico": "",
+  "personalidade": [],
+  "conceito_logo": "",
+  "ingredientes": [],
+  "cores": [
+    {"id": "primaria", "nome": "", "hex": "", "uso": "", "proporcao": 30, "pantone": "", "escala": true},
+    {"id": "texto", "nome": "", "hex": "", "uso": "", "proporcao": 10, "pantone": ""},
+    {"id": "fundo", "nome": "", "hex": "", "uso": "", "proporcao": 60, "pantone": ""}
+  ],
+  "tipografia": {
+    "titulo": {"familia": "", "peso": 700, "arquivo": "", "uso": ""},
+    "texto": {"familia": "", "peso": 400, "arquivo": "", "uso": ""}
+  },
+  "logos": {
+    "principal": "04-logo/principal.svg",
+    "vertical": "04-logo/vertical.svg",
+    "simbolo": "04-logo/simbolo.svg",
+    "nome": "04-logo/nome.svg"
+  },
+  "versoes": {},
+  "area_protecao": {"texto": "", "fracao_do_simbolo": 0.5},
+  "voz": {"somos": [], "nao_somos": [], "exemplos": []},
+  "nao_faca": [],
+  "elementos": {"grade": "", "padrao": "", "imagens": []},
+  "estilo": {"raio": 0},
+  "historia": {"ouvimos": [], "gasto": [], "vago": [], "perguntas": [], "percurso": []},
+  "contato": ""
+}
